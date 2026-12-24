@@ -19,7 +19,7 @@ These steps require a browser and cannot be exercised on a clean clone without p
 The proxy-clone run (Phase 17 AC-5) exercised this sequence in order:
 
 ```bash
-git clone <repo> && cd personalizer
+git clone <repo> && cd Personalizer
 npm install
 npx playwright install chromium
 npm run verify:keepalive          # no .env.local yet — offline legs only
