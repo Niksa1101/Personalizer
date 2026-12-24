@@ -110,6 +110,7 @@ The full operator guide covers account setup, every environment variable, verifi
 ```
 app/          Next.js routes: dashboard, campaigns, leads, queue, logs, settings, API + SSE
 components/   UI (shadcn/ui on Base UI)
+hooks/        Client-side React hooks
 lib/          Domain logic; lib/video/ holds merge planning, FFmpeg args, probe, transcode lock
 worker/       Background pipeline: recorder/, video/, page/, deploy/, cleanup/, steps/
 supabase/     SQL migrations and seed
