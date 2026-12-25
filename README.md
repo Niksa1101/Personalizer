@@ -114,6 +114,8 @@ hooks/        Client-side React hooks
 lib/          Domain logic; lib/video/ holds merge planning, FFmpeg args, probe, transcode lock
 worker/       Background pipeline: recorder/, video/, page/, deploy/, cleanup/, steps/
 supabase/     SQL migrations and seed
+proxy.ts      Next.js proxy: session cookie presence check before protected routes
+instrumentation.ts  startup environment check
 scripts/      verify:* acceptance harness, fixtures, generators
 docs/         PRD, technical design, DB schema, error reference, setup guide
 ```
