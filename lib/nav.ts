@@ -49,6 +49,7 @@ export const NAV_GROUPS: NavGroup[] = [
 
 export const NAV_ITEMS: NavItem[] = NAV_GROUPS.flatMap((group) => group.items)
 
+// Header title: exact nav match, then campaign detail, then section prefix.
 export function navTitleForPathname(pathname: string): string {
   if (pathname === "/") return "Dashboard"
 
