@@ -95,6 +95,7 @@ git clone https://github.com/Niksa1101/Personalizer.git && cd Personalizer
 npm install
 npx playwright install chromium
 cp .env.example .env.local        # fill in the eight required values
+npx supabase login
 npx supabase link --project-ref <your-project-ref>
 npx supabase db push
 npm run redis:up
