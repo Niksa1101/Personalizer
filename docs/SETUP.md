@@ -145,6 +145,7 @@ Three levels:
 | `npm test` | Unit tests |
 | `npm run typecheck` | TypeScript check |
 | `npm run lint` | ESLint |
+| `npm run docs:errors` | Regenerate `docs/Errors.md` from the code |
 | `npm run docs:errors:check` | Fail if `docs/Errors.md` has drifted from the code |
 | `npm run verify:auth` | Auth wire contract (dev server required) |
 | `npm run verify:shell` | Shell route reachability (dev server required) |
