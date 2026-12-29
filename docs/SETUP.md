@@ -150,6 +150,7 @@ Three levels:
 | `npm run verify:auth` | Auth wire contract (dev server required) |
 | `npm run verify:shell` | Shell route reachability (dev server required) |
 | `npm run verify:imports` | Dependency and binary smoke test — catches blocked `ffmpeg-static` postinstall |
+| `npm run verify:server-only` | A client import of `lib/supabase.ts` must fail the build |
 | `npm run verify:keepalive` | Secret hygiene + anon-key blast-radius checks |
 | `npm run check:urls` | Assert HTTP status (and `noindex` on 200) for deployed URLs |
 
