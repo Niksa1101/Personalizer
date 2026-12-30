@@ -153,6 +153,7 @@ Three levels:
 | `npm run verify:server-only` | A client import of `lib/supabase.ts` must fail the build |
 | `npm run verify:keepalive` | Secret hygiene + anon-key blast-radius checks |
 | `npm run check:urls` | Assert HTTP status (and `noindex` on 200) for deployed URLs |
+| `npm run adopt:site` | List foreign Netlify paths; `-- --apply` adopts them after a typed confirmation |
 
 One `verify:<phase>` script per phase — see `package.json` for the full list.
 
