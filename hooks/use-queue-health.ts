@@ -16,6 +16,7 @@ export type QueueHealthState = QueueHealthPollerState
 
 export { DEFAULT_POLL_MS, QUEUE_POLL_MS } from "@/lib/queue-health-poller"
 
+// All callers share one poller: fastest pollMs wins, detail if any asks.
 export function useQueueHealth(options?: {
   pollMs?: number
   detail?: boolean
