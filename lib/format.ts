@@ -1,3 +1,4 @@
+// Both formatters use en-US and the time zone of the runtime that calls them.
 export function formatDate(iso: string): string {
   return new Intl.DateTimeFormat("en-US", {
     dateStyle: "medium",
