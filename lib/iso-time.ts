@@ -7,6 +7,7 @@ export function isIsoTimestamp(value: string): boolean {
   return Number.isFinite(Date.parse(value))
 }
 
+/** Null for a missing value or anything `isIsoTimestamp` rejects. */
 export function parseIsoDateOrNull(value: string | undefined): Date | null {
   if (!value) return null
   if (!isIsoTimestamp(value)) return null
